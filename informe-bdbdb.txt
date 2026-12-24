@@ -1,0 +1,30 @@
+INFORME TÉCNICO · Personajes
+Obra: Bdbdb
+Puntuación: 0/100
+
+MÉTRICAS
+- Palabras: 69
+- Documentos: 7
+- Media por capítulo: 10
+- Diálogos: 1
+- Personajes: 1
+- Relaciones: 0
+- Sucesos: 0
+- Páginas: 2
+- Referencias: 0
+
+CRITERIOS
+[FALTA] Fichas de personaje — 1 ficha registradas (se recomiendan al menos 3)
+[FALTA] Deseo definido — 0 de 1 tienen deseo (0%)
+[FALTA] Herida o miedo — 0 de 1 tienen herida (0%)
+[FALTA] Voz propia — 0 de 1 tienen voz descrita (0%)
+[FALTA] Arco trazado — 0 de 1 tienen arco (0%)
+[FALTA] Relaciones tejidas — 0 relaciones para 1 personajes
+[FALTA] Reparto sin fichas vacías — 0 de 1 tienen descripción física
+
+RECOMENDACIONES
+- @ficha para crear la ficha de cada personaje
+- @reparto para analizar el elenco
+- Revisa el estudio de personaje para el aspecto
+
+Tema de referencia: Personajes
